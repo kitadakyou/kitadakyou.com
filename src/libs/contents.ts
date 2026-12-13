@@ -7,6 +7,12 @@ type ContentApi = {
 
 export const contents: ContentApi[] = [
    {
+    path: '/blog/i-want-to-be-more-cultured',
+    title: '俺はもっと教養を身につけたい',
+    date: new Date('2026-12-13'),
+    genre: 'blog'
+   },
+   {
     path: '/blog/japanese-prime-ministers-speech-at-america-dinner-party',
     title: 'アメリカの晩餐会での岸田総理のスピーチを見た',
     date: new Date('2026-08-14'),
