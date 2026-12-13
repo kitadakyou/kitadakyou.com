@@ -7,6 +7,12 @@ type ContentApi = {
 
 export const contents: ContentApi[] = [
    {
+    path: '/blog/refactor-now',
+    title: 'リファクタリングは今やれ',
+    date: new Date('2026-12-14'),
+    genre: 'article'
+   },
+   {
     path: '/blog/i-want-to-be-more-cultured',
     title: '俺はもっと教養を身につけたい',
     date: new Date('2026-12-13'),
