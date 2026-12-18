@@ -7,6 +7,9 @@ const withMDX = createMDX({
 
 const nextConfig = {
   pageExtensions: ['js', 'jsx', 'md', 'mdx', 'ts', 'tsx'],
+  experimental: {
+    agentUpgrade: 'latest',
+  },
 }
 
 export default withMDX(nextConfig)
